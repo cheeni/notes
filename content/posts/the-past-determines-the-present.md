@@ -18,3 +18,5 @@ There are many such variables that finally determine the kind of sleep that is a
 Merely by looking at how a person's sleeping body is positioned, one may be able to tell whether the person is physically tired or mentally tired, whether the person is having a restful sleep or a restless sleep.
 
 Though one may dream of various activities, the setup for the dream is dictated based on the karmas of the day of one's life. Similarly, even when one wishes for sound sleep it may evade us, because of past actions. So I would like to underscore that sleep itself is a gift of the past, determined by the actions done during the day and not during sleep. Similarly, the actions of this life determine the next life, and it's the actions of past lives that determine the outcomes in this life.
+
+If the quality of your rest depends on how you live your waking hours, then the quality of your future depends on the integrity and awareness of your actions right now.
