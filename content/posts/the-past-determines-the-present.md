@@ -1,4 +1,4 @@
-+++ title = You have already worked for everything in this life.' date = 2026-11-29 draft = false +++
++++ title = 'You have already worked for everything in this life.' date = 2026-11-29 draft = false +++
 
 
 
