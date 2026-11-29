@@ -1,4 +1,4 @@
-+++ title = 'You have already worked for everything in this life.' date = 2026-11-29 draft = false +++
++++ title = ‘You have already worked for everything in this life.' date = 2026-11-29 draft = false +++
 
 
 
@@ -15,5 +15,7 @@ There are many such variables that finally determine the kind of sleep that is a
 
 Merely by looking at how a person's sleeping body is positioned, one may be able to tell whether the person is physically tired or mentally tired, whether the person is having a restful sleep or a restless sleep.
 
-Though sleep is only known by a single word in the English language, it's simply called "sleep", in Indian languages, it has been divided into various dimensions as nidra, yoganidra, swapna , shushupti, turiya etc. For now, those matters are outside the scope of this topic, but I would like to underscore that sleep itself is a gift of the past, determined by the actions done during the day and not during sleep. Similarly, the actions of this life determine the next life, and it's the actions of past lives that determine the outcomes in this life.
+Though one may dream of activities the setup for the dream is preset by life based on the karmas of the day, so I would like to underscore that sleep itself is a gift of the past, determined by the actions done during the day and not during sleep. Similarly, the actions of this life determine the next life, and it's the actions of past lives that determine the outcomes in this life. 
+
+
 
