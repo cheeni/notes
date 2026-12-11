@@ -12,7 +12,7 @@ Whatever they produce won't be appreciated either by themselves or by others bec
 
 An artist who paints a picture over several weeks derives a satisfaction and has a soul connection to it that an AI-generated picture can't give. AI output is transient, and most won't remember what they did with it.
 
-Or consider how we adapt to connectivity.
+Or consider how we adapt to connectivity:
 
 When long-distance telephone calls took one to three days to connect, people planned what to say while they waited. Today, we have instant connectivity everywhere in the world, and with it comes the expectation that everything must happen instantly. Yet despite all this connectivity, we face a loneliness crisis and a loss of genuine human contact. We respond with emojis because we are too connected and can't respond to every message in detail.
 
