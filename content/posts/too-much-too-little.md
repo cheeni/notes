@@ -26,9 +26,11 @@ In pre-electricity days, when light and sound were scarce, night meant darkness 
 
 Today, when electric lights illuminate the night every day and entertainment devices constantly pump out music and noise, the light and sound of fireworks lose their meaning. Things lose their value when they exist in abundance.
 
-That does not mean scarcity is any better. Abundance produces a sense of numbness while scarcity produces a sense of craving.
+That does not mean scarcity is any better. 
 
 We pursue abundance to escape scarcity, just as we chase the future to escape the past, yet the future does not make us happy. It is simply the same problem in a different form. In scarcity, we experience craving, wanting things we cannot have. In abundance, we have things, yet we become numb to them and cannot enjoy them.
+
+Abundance produces a sense of numbness while scarcity produces a sense of craving, both causes of suffering.
 
 We tend to think AI is a once-in-a-lifetime anomaly, but this cycle has always existed. The stated goal of innovation is to improve life and make the human experience more fulfilling, though historically it rarely works out that way. Whenever we optimize something for efficiency, we strip away its value. Still, we can't go back to the old ways because they appear too difficult.
 
@@ -38,7 +40,7 @@ In the Devi Mahatmyam, Devi confronts two demons: Shumbha and Nishumbha. Shumbha
 
 Neither solves our problems.
 
-Psychologically, Shumbha arrives with success, breeding conceit and the feeling that no one is better than you. Nishumbha arrives when things go wrong, breeding depression and the feeling that no one is worse than you. Fundamentally bot breed ingratitude.
+Psychologically, Shumbha arrives with success, breeding conceit and the feeling that no one is better than you. Nishumbha arrives when things go wrong, breeding depression and the feeling that no one is worse than you. Fundamentally both breed ingratitude.
 
 Caught between conceit and depression, you experience the core problem of duality.
 
