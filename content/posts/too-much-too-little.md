@@ -14,7 +14,7 @@ An artist who paints a picture over several weeks derives a satisfaction and has
 
 Or consider how we adapt to connectivity.
 
-When long-distance telephone calls took one to three days to connect, people accepted the wait. Today, we have instant connectivity everywhere in the world, and with it comes the expectation that everything must happen instantly. Yet despite all this connectivity, we face a loneliness crisis and a loss of genuine human contact.
+When long-distance telephone calls took one to three days to connect, people planned what to say while they waited. Today, we have instant connectivity everywhere in the world, and with it comes the expectation that everything must happen instantly. Yet despite all this connectivity, we face a loneliness crisis and a loss of genuine human contact. We respond with emojis because we are too connected and can't respond to every message in detail.
 
 Before automobiles and rapid transport, a family pilgrimage to Tirupati was a major undertaking, a month-long mission by bullock cart, with a week to travel each way and a week spent at the temple. You did not do things lightly; you did them only when they carried deep meaning and purpose, and when your devotion was sufficiently strong. Today, Tirupati is packed with crowds that arrive in the morning, leave at night, and spend their time lost in their phones even as they wait.
 
